@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Ernährung">
+  <meta name="robots" content="noindex">
+  <title>Ernährung</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <div class="ph">
+    <button id="banner" hidden>Neue Version verfügbar. Zum Aktualisieren tippen</button>
+    <div id="note" role="status" hidden></div>
+    <main id="v"></main>
+    <nav class="tabs"><a href="#/heute">Heute</a><a href="#/woche">Woche</a><a href="#/zutaten">Zutaten</a><a href="#/koerper">Körper</a><a href="#/mehr">Mehr</a></nav>
+  </div>
+  <dialog id="ask"><p></p><div class="two"><button>Abbrechen</button><button></button></div></dialog>
+  <script src="data.js?v=1"></script>
+  <script src="db.js?v=1"></script>
+  <script src="backup.js?v=1"></script>
+  <script src="kraft.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
