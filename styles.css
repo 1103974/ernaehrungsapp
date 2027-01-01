@@ -75,3 +75,4 @@ body{margin:0;overflow-x:clip;background:var(--bg)}
 #banner{position:sticky;top:env(safe-area-inset-top);z-index:3;display:block;width:100%;min-height:44px;border-radius:12px;background:var(--text-accent);color:var(--on);margin-bottom:12px;font-weight:600}#banner[hidden]{display:none}
 .ph input[type=file]{display:none}.ph label.act{display:grid;place-items:center;color:inherit;font-size:15px;cursor:pointer}
 #ask{border:0;border-radius:18px;background:var(--bg);color:var(--text-primary);width:min(340px,calc(100% - 32px));padding:18px;font:15px/1.45 -apple-system,system-ui,sans-serif}#ask::backdrop{background:rgb(0 0 0/.5)}#ask .two button{font:inherit;min-height:44px;border-radius:12px;border:1px solid var(--border);background:none;color:inherit;font-weight:600}
+.grp{font-weight:600;margin:12px 0 2px}
