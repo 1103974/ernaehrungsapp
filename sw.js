@@ -2,7 +2,7 @@
 // Antwortet sofort aus dem Cache und aktualisiert im Hintergrund.
 // Bei JEDER Änderung: VERSION erhöhen, dieselbe Nummer bei ?v= in index.html setzen, neue Dateien in FILES eintragen.
 // Alle Apps unter 1103974.github.io teilen sich die Caches: nur Caches mit eigenem Präfix löschen.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const PREFIX = 'ernaehrungsapp-';
 const CACHE = PREFIX + VERSION;
 const SCOPE = self.registration.scope;
